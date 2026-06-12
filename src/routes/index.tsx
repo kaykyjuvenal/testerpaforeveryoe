@@ -5,6 +5,7 @@ import heroBg from "@/assets/hero-bg.jpg";
 import ifspLogo from "@/assets/ifsp.png.asset.json";
 import automationEdgeLogo from "@/assets/automation-edge.png.asset.json";
 import pmSilvaLogo from "@/assets/pm-silva.png.asset.json";
+import visualStudioOfficeLogo from "@/assets/visual-studio-office.png.asset.json";
 import {
   Bot, Workflow, GraduationCap, Handshake, Mail, MessageCircle,
   ArrowRight, CheckCircle2, Sparkles, Clock, Target, Users,
