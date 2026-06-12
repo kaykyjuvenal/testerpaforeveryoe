@@ -5,6 +5,7 @@ import heroBg from "@/assets/hero-bg.jpg";
 import ifspLogo from "@/assets/ifsp.png.asset.json";
 import automationEdgeLogo from "@/assets/automation-edge.png.asset.json";
 import pmSilvaLogo from "@/assets/pm-silva.png.asset.json";
+import visualStudioOfficeLogo from "@/assets/visual-studio-office.png.asset.json";
 import {
   Bot, Workflow, GraduationCap, Handshake, Mail, MessageCircle,
   ArrowRight, CheckCircle2, Sparkles, Clock, Target, Users,
@@ -425,19 +426,20 @@ function Index() {
             <span className="text-xs font-semibold tracking-widest uppercase text-accent">Parceiros</span>
             <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-primary">Marcas que constroem essa jornada com a gente.</h2>
           </div>
-          <div className="mt-12 grid sm:grid-cols-3 gap-6">
+          <div className="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { t: "IFSP — Campus São Carlos", s: "Extensão acadêmica & formação", logo: ifspLogo.url },
-              { t: "Automation Edge", s: "Plataforma oficial de RPA", logo: automationEdgeLogo.url },
-              { t: "PM Silva Motores Elétricos", s: "Projetos em parceria", logo: pmSilvaLogo.url },
+              { t: "IFSP — Campus São Carlos", s: "Extensão acadêmica & formação", logo: ifspLogo.url, href: "https://scl.ifsp.edu.br/" },
+              { t: "Automation Edge", s: "Plataforma oficial de RPA", logo: automationEdgeLogo.url, href: "https://automationedge.com/" },
+              { t: "PM Silva Motores Elétricos", s: "Projetos em parceria", logo: pmSilvaLogo.url, href: "https://pmsilvamotores.com.br/" },
+              { t: "Visual Studio Office", s: "Consultoria parceira", logo: visualStudioOfficeLogo.url, href: "https://visual-studio-office-system.lovable.app/" },
             ].map((p) => (
-              <div key={p.t} className="rounded-2xl bg-card border border-border p-8 text-center shadow-soft flex flex-col items-center">
+              <a key={p.t} href={p.href} target="_blank" rel="noreferrer" className="rounded-2xl bg-card border border-border p-8 text-center shadow-soft flex flex-col items-center hover:shadow-elegant hover:-translate-y-1 transition">
                 <div className="h-20 flex items-center justify-center mb-4">
                   <img src={p.logo} alt={p.t} className="max-h-20 max-w-[160px] object-contain" />
                 </div>
                 <div className="text-lg font-bold text-primary">{p.t}</div>
                 <div className="text-sm text-muted-foreground mt-2">{p.s}</div>
-              </div>
+              </a>
             ))}
           </div>
         </div>
