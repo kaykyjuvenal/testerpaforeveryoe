@@ -200,7 +200,7 @@ function Index() {
               Tecnologia acessível, resultados mensuráveis.
             </h2>
             <p className="mt-5 text-lg text-muted-foreground">
-              Existimos para levar Automação Robótica de Processos a todo tipo de pessoa e empresa, em parceria com o IFSP — Campus São Carlos — formando novos profissionais e gerando valor real.
+              Existimos para levar Automação Robótica de Processos a todo tipo de pessoa e empresa, gerando valor real através do ganho de horas.
             </p>
           </div>
 
@@ -431,7 +431,7 @@ function Index() {
               { t: "IFSP — Campus São Carlos", s: "Extensão acadêmica & formação", logo: ifspLogo.url, href: "https://scl.ifsp.edu.br/" },
               { t: "Automation Edge", s: "Plataforma oficial de RPA", logo: automationEdgeLogo.url, href: "https://automationedge.com/" },
               { t: "PM Silva Motores Elétricos", s: "Projetos em parceria", logo: pmSilvaLogo.url, href: "https://pmsilvamotores.com.br/" },
-              { t: "Visual Studio Office", s: "Consultoria parceira", logo: visualStudioOfficeLogo.url, href: "https://visual-studio-office-system.lovable.app/" },
+              { t: "Visual Studio Office", s: "Desenvolvedora Parceira", logo: visualStudioOfficeLogo.url, href: "https://visual-studio-office-system.lovable.app/" },
             ].map((p) => (
               <a key={p.t} href={p.href} target="_blank" rel="noreferrer" className="rounded-2xl bg-card border border-border p-8 text-center shadow-soft flex flex-col items-center hover:shadow-elegant hover:-translate-y-1 transition">
                 <div className="h-20 flex items-center justify-center mb-4">
