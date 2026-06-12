@@ -270,8 +270,8 @@ function Index() {
                 <span className="text-sm font-semibold text-muted-foreground">Modelo 01</span>
               </div>
               <h3 className="mt-5 text-2xl font-bold text-primary">Body Shop Gerenciado</h3>
-              <p className="mt-3 text-muted-foreground">
-                Alocação remota de profissionais certificados em Automation Edge para mapear processos e construir robôs sob a gestão da nossa startup. Você define o ritmo: de <strong>5 a 40 horas semanais</strong>, pelo tempo que precisar.
+              <p className="mt-3 text-muted-foreground whitespace-pre-line">
+                Alocação remota de profissionais certificados em Automation Edge para mapear processos e construir robôs sob a gestão da nossa startup, você define o ritmo: de <strong>5 a 40 horas semanais</strong>, pelo tempo que precisar.
               </p>
               <ul className="mt-6 space-y-3">
                 {[
@@ -290,8 +290,8 @@ function Index() {
                 <span className="text-sm font-semibold text-muted-foreground">Modelo 02</span>
               </div>
               <h3 className="mt-5 text-2xl font-bold text-primary">Contrato por Horas de Projeto</h3>
-              <p className="mt-3 text-muted-foreground">
-                Após o mapeamento, estimamos as horas de implementação por robô e entregamos processo a processo — de <strong>1 a N processos</strong>, sem limite. Cada robô é liberado para uso após aprovação.
+              <p className="mt-3 text-muted-foreground whitespace-pre-line">
+                Após o mapeamento, estimamos as horas de implementação por robô e entregamos processo a processo de 1 a N processos, sem limite.{"\n\n\n"}&nbsp;Cada robô é liberado para uso após aprovação.
               </p>
               <ul className="mt-6 space-y-3">
                 {[
@@ -328,8 +328,8 @@ function Index() {
             <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-primary">
               Workshops completos de Inovação com RPA.
             </h2>
-            <p className="mt-5 text-lg text-muted-foreground">
-              Uma imersão na ferramenta Automation Edge: modelagem de processos, casos de uso reais e oficinas para preparar a sua equipe a automatizar o dia a dia. Definimos juntos a quantidade de semanas ou horas ideal.
+            <p className="mt-5 text-lg text-muted-foreground whitespace-pre-line">
+              Uma imersão na ferramenta Automation Edge: modelagem de processos, casos de uso reais e oficinas para preparar a sua equipe a automatizar o dia a dia, definimos juntos a quantidade de semanas ou horas ideal.
             </p>
             <div className="mt-8 grid sm:grid-cols-2 gap-4">
               {[
@@ -361,11 +361,13 @@ function Index() {
               <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-primary">
                 Plataforma Automation Edge, com licença anual.
               </h2>
-              <p className="mt-5 text-lg text-muted-foreground">
-                O licenciamento é anual e dá acesso ao portal Automation Edge, onde os robôs ficam disponíveis para agendamento em agentes (máquinas virtuais ou físicas) ou execução manual. Os robôs entram em fila conforme o calendário e a disponibilidade do agente.
+              <p className="mt-5 text-lg text-muted-foreground whitespace-pre-line">
+                O licenciamento é anual e dá acesso ao portal Automation Edge, onde os robôs ficam disponíveis para agendamento em agentes (máquinas virtuais ou físicas) ou execução manual.{"\n\n\n"}
+                Os robôs entram em fila conforme o calendário e a disponibilidade do agente.
               </p>
-              <p className="mt-4 text-muted-foreground">
-                O contato inicial com a Automation Edge precisa ser feito antes do fechamento do serviço — para garantir transparência nos valores. Não participamos da negociação direta com a ferramenta, preservando a sua autonomia.
+              <p className="mt-4 text-muted-foreground whitespace-pre-line">
+                O contato inicial com a Automation Edge precisa ser feito antes do fechamento do serviço para garantir transparência nos valores.{"\n\n\n"}
+                Não participamos da negociação direta com a ferramenta, preservando a sua autonomia.
               </p>
             </div>
             <div className="grid gap-4">
