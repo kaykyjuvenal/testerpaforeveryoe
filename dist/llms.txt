@@ -1,0 +1,13 @@
+# RPA For Everyone
+
+> Startup brasileira de automação RPA (Robotic Process Automation) que oferece Body Shop, projetos por hora, licenciamento da plataforma Automation Edge e workshops de capacitação.
+
+A RPA For Everyone leva automação inteligente a empresas de todos os portes, transformando processos manuais em automações eficientes que reduzem falhas, aumentam a produtividade e devolvem horas valiosas para o time. Parceiros oficiais Automation Edge e IFSP São Carlos.
+
+## Pages
+
+- [Início](/): Visão geral da RPA For Everyone, serviços, produtos, licenciamento, equipe, parceiros e contato.
+
+## Blog
+
+- [O que é RPA](/blog/o-que-e-rpa): Guia completo sobre Automação Robótica de Processos, benefícios, casos de uso e a diferença para o Recibo de Pagamento Autônomo.
