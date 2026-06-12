@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import logoAsset from "@/assets/rpa-logo.png.asset.json";
 import heroBg from "@/assets/hero-bg.jpg";
@@ -77,6 +77,7 @@ const NAV = [
   { label: "Licenciamento", href: "#licenciamento" },
   { label: "Equipe", href: "#equipe" },
   { label: "Parceiros", href: "#parceiros" },
+  { label: "Blog", href: "/blog/o-que-e-rpa", isRoute: true },
   { label: "Contato", href: "#contato" },
 ];
 
@@ -92,11 +93,21 @@ function Index() {
             <img src={logoAsset.url} alt="RPA For Everyone" className="h-11 w-auto" />
           </a>
           <nav className="hidden lg:flex items-center gap-8">
-            {NAV.map((n) => (
-              <a key={n.href} href={n.href} className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-                {n.label}
-              </a>
-            ))}
+            {NAV.map((n) =>
+              n.isRoute ? (
+                <Link
+                  key={n.href}
+                  to={n.href}
+                  className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+                >
+                  {n.label}
+                </Link>
+              ) : (
+                <a key={n.href} href={n.href} className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
+                  {n.label}
+                </a>
+              )
+            )}
           </nav>
           <a href="https://wa.me/16981565435?text=Ol%C3%A1%2C%20vi%20seu%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noreferrer" className="hidden lg:inline-flex items-center gap-2 rounded-full bg-gradient-accent px-5 py-2.5 text-sm font-semibold text-accent-foreground shadow-accent hover:opacity-95 transition">
             Fale Conosco <ArrowRight className="w-4 h-4" />
@@ -108,11 +119,22 @@ function Index() {
         {menuOpen && (
           <div className="lg:hidden border-t border-border bg-background">
             <div className="px-6 py-4 flex flex-col gap-3">
-              {NAV.map((n) => (
-                <a key={n.href} href={n.href} onClick={() => setMenuOpen(false)} className="text-sm font-medium text-muted-foreground hover:text-foreground py-1">
-                  {n.label}
-                </a>
-              ))}
+              {NAV.map((n) =>
+                n.isRoute ? (
+                  <Link
+                    key={n.href}
+                    to={n.href}
+                    onClick={() => setMenuOpen(false)}
+                    className="text-sm font-medium text-muted-foreground hover:text-foreground py-1"
+                  >
+                    {n.label}
+                  </Link>
+                ) : (
+                  <a key={n.href} href={n.href} onClick={() => setMenuOpen(false)} className="text-sm font-medium text-muted-foreground hover:text-foreground py-1">
+                    {n.label}
+                  </a>
+                )
+              )}
               <a href="https://wa.me/16981565435?text=Ol%C3%A1%2C%20vi%20seu%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noreferrer" onClick={() => setMenuOpen(false)} className="mt-2 inline-flex justify-center items-center rounded-full bg-gradient-accent px-5 py-2.5 text-sm font-semibold text-accent-foreground">
                 Fale Conosco
               </a>
