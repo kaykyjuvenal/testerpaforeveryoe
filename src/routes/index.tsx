@@ -91,7 +91,7 @@ function Index() {
       <header className="fixed top-0 inset-x-0 z-50 backdrop-blur-xl bg-background/75 border-b border-border/60">
         <div className="mx-auto max-w-7xl px-6 h-18 py-3 flex items-center justify-between">
           <a href="#inicio" className="flex items-center gap-3">
-            <img src={logoAsset.url} alt="RPA For Everyone" className="h-11 w-auto" />
+            <img src={logoAsset.url} alt="RPA For Everyone" className="h-16 w-auto" />
           </a>
           <nav className="hidden lg:flex items-center gap-8">
             {NAV.map((n) =>
@@ -494,7 +494,7 @@ function Index() {
       <footer className="border-t border-border bg-secondary/30 py-10">
         <div className="mx-auto max-w-7xl px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <img src={logoAsset.url} alt="RPA For Everyone" className="h-9 w-auto" />
+            <img src={logoAsset.url} alt="RPA For Everyone" className="h-12 w-auto" />
           </div>
           <p className="text-sm text-muted-foreground text-center">
             © 2026 RPA For Everyone — Todos os direitos reservados.
