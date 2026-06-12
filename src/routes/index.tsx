@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import logoAsset from "@/assets/rpa-logo.png.asset.json";
 import heroBg from "@/assets/hero-bg.jpg";
