@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rpaforeveryone.lovable.app/sitemap.xml
